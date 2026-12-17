@@ -4,10 +4,6 @@ import math
 from statistics import mean
 
 
-def todo(name):
-    raise NotImplementedError(f"Complete {name} in lab.py · 请在 lab.py 补全 {name}")
-
-
 def dot(a, b):
     return sum(x*y for x, y in zip(a, b, strict=True))
 
@@ -30,8 +26,7 @@ def sigmoid(x):
 def lab07(rng):
     """Compare a single style pair and the mean of three differences."""
     differences = [[2, 1], [2, -1], [2, 0]]
-    # TODO avg · See README.md for the exercise.
-    avg = todo("avg")
+    avg = [mean(col) for col in zip(*differences)]
     rows = []
     for label, v in [('single', differences[0]), ('mean', avg)]:
         for strength in [-2, 0, 2]:
